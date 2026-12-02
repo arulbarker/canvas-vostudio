@@ -7,7 +7,7 @@
         en: {
           'nav.voiceover':'Voice Over','nav.dialog':'Dialog','nav.longform':'Long-form','nav.library':'Voice Library','nav.history':'History',
           'common.ok':'OK','common.cancel':'Cancel','common.iosSaveHint':'Long-press the audio to save it.',
-          'relay.pair':'Pair','relay.pairCode':'Pairing code:','relay.title':'Private relay','relay.url':'Relay URL','relay.token':'Token','relay.sub':'Subfolder (optional)','relay.save':'Save & test','relay.off':'Turn off','relay.chip':'Relay','relay.saved':'Saved:','relay.fail':'Relay failed','relay.pingFail':'Relay not reachable or wrong token',
+          'relay.pair':'Pair','relay.pairCode':'Pairing code:','relay.emailSent':'Students: a 10-digit code was sent to your purchase email.','relay.emailFail':'Students: could not send the email code, press Pair again in a minute.','relay.title':'Private relay','relay.url':'Relay URL','relay.token':'Token','relay.sub':'Subfolder (optional)','relay.save':'Save & test','relay.off':'Turn off','relay.chip':'Relay','relay.saved':'Saved:','relay.fail':'Relay failed','relay.pingFail':'Relay not reachable or wrong token',
           'vo.title':'Voice Over','vo.textPh':'Type or paste your script here...','vo.director':'Director (style instruction)','vo.directorPh':'e.g. Read calmly and slowly','vo.voice':'Voice','vo.generate':'Generate','vo.save':'Save','vo.ready':'Ready.','vo.generating':'Generating audio...','vo.errEmpty':'Please enter some text first.',
           'preset.news':'News Anchor','preset.story':'Storyteller','preset.cheerful':'Cheerful','preset.sad':'Sad','preset.calm':'Calm','preset.energetic':'Energetic','preset.asmr':'ASMR','preset.ads':'Hard-Sell Ad','preset.friendly':'Friendly','preset.firm':'Firm',
           'lib.title':'Voice Library','lib.all':'All','lib.female':'Female','lib.male':'Male','lib.fav':'Favorites','lib.preview':'Preview','lib.previewText':'Hello, this is a preview of my voice.',
@@ -27,7 +27,7 @@
         id: {
           'nav.voiceover':'Voice Over','nav.dialog':'Dialog','nav.longform':'Naskah Panjang','nav.library':'Pustaka Suara','nav.history':'Riwayat',
           'common.ok':'OK','common.cancel':'Batal','common.iosSaveHint':'Tekan lama audio untuk menyimpannya.',
-          'relay.pair':'Pasangkan','relay.pairCode':'Kode pairing:','relay.title':'Relay pribadi','relay.url':'URL relay','relay.token':'Token','relay.sub':'Subfolder (opsional)','relay.save':'Simpan & uji','relay.off':'Matikan','relay.chip':'Relay','relay.saved':'Tersimpan:','relay.fail':'Relay gagal','relay.pingFail':'Relay tidak terjangkau atau token salah',
+          'relay.pair':'Pasangkan','relay.pairCode':'Kode pairing:','relay.emailSent':'Murid: kode 10 angka dikirim ke email pembelianmu.','relay.emailFail':'Murid: email kode gagal dikirim, tekan Pasangkan lagi 1 menit lagi.','relay.title':'Relay pribadi','relay.url':'URL relay','relay.token':'Token','relay.sub':'Subfolder (opsional)','relay.save':'Simpan & uji','relay.off':'Matikan','relay.chip':'Relay','relay.saved':'Tersimpan:','relay.fail':'Relay gagal','relay.pingFail':'Relay tidak terjangkau atau token salah',
           'vo.title':'Voice Over','vo.textPh':'Ketik atau tempel naskahmu di sini...','vo.director':'Director (instruksi gaya)','vo.directorPh':'mis. Baca dengan tenang dan pelan','vo.voice':'Suara','vo.generate':'Buat','vo.save':'Simpan','vo.ready':'Siap.','vo.generating':'Membuat audio...','vo.errEmpty':'Masukkan teks dulu ya.',
           'preset.news':'Pembaca Berita','preset.story':'Pendongeng','preset.cheerful':'Ceria','preset.sad':'Sedih','preset.calm':'Tenang','preset.energetic':'Energik','preset.asmr':'ASMR','preset.ads':'Iklan Hard-Sell','preset.friendly':'Ramah','preset.firm':'Tegas',
           'lib.title':'Pustaka Suara','lib.all':'Semua','lib.female':'Wanita','lib.male':'Pria','lib.fav':'Favorit','lib.preview':'Pratinjau','lib.previewText':'Halo, ini contoh suara saya.',
@@ -47,7 +47,7 @@
         ms: {
           'nav.voiceover':'Voice Over','nav.dialog':'Dialog','nav.longform':'Skrip Panjang','nav.library':'Pustaka Suara','nav.history':'Sejarah',
           'common.ok':'OK','common.cancel':'Batal','common.iosSaveHint':'Tekan lama audio untuk menyimpannya.',
-          'relay.pair':'Pasangkan','relay.pairCode':'Kod pasangan:','relay.title':'Relay peribadi','relay.url':'URL relay','relay.token':'Token','relay.sub':'Subfolder (pilihan)','relay.save':'Simpan & uji','relay.off':'Matikan','relay.chip':'Relay','relay.saved':'Disimpan:','relay.fail':'Relay gagal','relay.pingFail':'Relay tidak dapat dicapai atau token salah',
+          'relay.pair':'Pasangkan','relay.pairCode':'Kod pasangan:','relay.emailSent':'Pelajar: kod 10 digit dihantar ke emel pembelian anda.','relay.emailFail':'Pelajar: emel kod gagal dihantar, tekan Pasangkan lagi selepas 1 minit.','relay.title':'Relay peribadi','relay.url':'URL relay','relay.token':'Token','relay.sub':'Subfolder (pilihan)','relay.save':'Simpan & uji','relay.off':'Matikan','relay.chip':'Relay','relay.saved':'Disimpan:','relay.fail':'Relay gagal','relay.pingFail':'Relay tidak dapat dicapai atau token salah',
           'vo.title':'Voice Over','vo.textPh':'Taip atau tampal skrip anda di sini...','vo.director':'Director (arahan gaya)','vo.directorPh':'cth. Baca dengan tenang dan perlahan','vo.voice':'Suara','vo.generate':'Jana','vo.save':'Simpan','vo.ready':'Sedia.','vo.generating':'Menjana audio...','vo.errEmpty':'Sila masukkan teks dahulu.',
           'preset.news':'Pembaca Berita','preset.story':'Pencerita','preset.cheerful':'Ceria','preset.sad':'Sedih','preset.calm':'Tenang','preset.energetic':'Bertenaga','preset.asmr':'ASMR','preset.ads':'Iklan Hard-Sell','preset.friendly':'Mesra','preset.firm':'Tegas',
           'lib.title':'Pustaka Suara','lib.all':'Semua','lib.female':'Wanita','lib.male':'Lelaki','lib.preview':'Pratonton','lib.fav':'Kegemaran','lib.previewText':'Helo, ini contoh suara saya.',
@@ -992,9 +992,10 @@
           ov.querySelector('#relay-pair').addEventListener('click', async ()=>{
             const my=++pairId; msg.textContent='...';
             try{
-              const r=await fetch(baseUrl()+'/pasang/mulai',{method:'POST'}); const j=await r.json();
+              const siapa={ email: localStorage.getItem('vo_email')||'', device: localStorage.getItem('vo_device')||'' };
+              const r=await fetch(baseUrl()+'/pasang/mulai',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(siapa)}); const j=await r.json();
               if(!(r.ok && j.ok)) throw new Error('mulai');
-              msg.textContent=t('relay.pairCode')+' '+j.code;
+              msg.textContent=t('relay.pairCode')+' '+j.code+(j.murid==='dikirim' ? ' \u00b7 '+t('relay.emailSent') : j.murid==='gagal' ? ' \u00b7 '+t('relay.emailFail') : '');
               for(let i=0;i<150 && my===pairId;i++){
                 await new Promise(res=>setTimeout(res,2000));
                 if(my!==pairId) return;
