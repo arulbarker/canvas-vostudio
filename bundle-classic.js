@@ -7,7 +7,7 @@
         en: {
           'nav.voiceover':'Voice Over','nav.dialog':'Dialog','nav.longform':'Long-form','nav.library':'Voice Library','nav.history':'History',
           'common.ok':'OK','common.cancel':'Cancel','common.iosSaveHint':'Long-press the audio to save it.',
-          'relay.pair':'Pair','relay.pairCode':'Pairing code:','relay.emailSent':'Students: a 10-digit code was sent to your purchase email.','relay.emailFail':'Students: could not send the email code, press Pair again in a minute.','relay.title':'Private relay','relay.url':'Relay URL','relay.token':'Token','relay.sub':'Subfolder (optional)','relay.save':'Save & test','relay.off':'Turn off','relay.chip':'Relay','relay.saved':'Saved:','relay.fail':'Relay failed','relay.pingFail':'Relay not reachable or wrong token',
+          'relay.pair':'Pair','relay.pairCode':'Pairing code:','relay.muridKode':'Student relay (for the PC puller):','relay.emailSent':'Students: a 10-digit code was sent to your purchase email.','relay.emailFail':'Students: could not send the email code, press Pair again in a minute.','relay.title':'Private relay','relay.url':'Relay URL','relay.token':'Token','relay.sub':'Subfolder (optional)','relay.save':'Save & test','relay.off':'Turn off','relay.chip':'Relay','relay.saved':'Saved:','relay.fail':'Relay failed','relay.pingFail':'Relay not reachable or wrong token',
           'vo.title':'Voice Over','vo.textPh':'Type or paste your script here...','vo.director':'Director (style instruction)','vo.directorPh':'e.g. Read calmly and slowly','vo.voice':'Voice','vo.generate':'Generate','vo.save':'Save','vo.ready':'Ready.','vo.generating':'Generating audio...','vo.errEmpty':'Please enter some text first.',
           'preset.news':'News Anchor','preset.story':'Storyteller','preset.cheerful':'Cheerful','preset.sad':'Sad','preset.calm':'Calm','preset.energetic':'Energetic','preset.asmr':'ASMR','preset.ads':'Hard-Sell Ad','preset.friendly':'Friendly','preset.firm':'Firm',
           'lib.title':'Voice Library','lib.all':'All','lib.female':'Female','lib.male':'Male','lib.fav':'Favorites','lib.preview':'Preview','lib.previewText':'Hello, this is a preview of my voice.',
@@ -27,7 +27,7 @@
         id: {
           'nav.voiceover':'Voice Over','nav.dialog':'Dialog','nav.longform':'Naskah Panjang','nav.library':'Pustaka Suara','nav.history':'Riwayat',
           'common.ok':'OK','common.cancel':'Batal','common.iosSaveHint':'Tekan lama audio untuk menyimpannya.',
-          'relay.pair':'Pasangkan','relay.pairCode':'Kode pairing:','relay.emailSent':'Murid: kode 10 angka dikirim ke email pembelianmu.','relay.emailFail':'Murid: email kode gagal dikirim, tekan Pasangkan lagi 1 menit lagi.','relay.title':'Relay pribadi','relay.url':'URL relay','relay.token':'Token','relay.sub':'Subfolder (opsional)','relay.save':'Simpan & uji','relay.off':'Matikan','relay.chip':'Relay','relay.saved':'Tersimpan:','relay.fail':'Relay gagal','relay.pingFail':'Relay tidak terjangkau atau token salah',
+          'relay.pair':'Pasangkan','relay.pairCode':'Kode pairing:','relay.muridKode':'Relay murid (untuk penarik di PC):','relay.emailSent':'Murid: kode 10 angka dikirim ke email pembelianmu.','relay.emailFail':'Murid: email kode gagal dikirim, tekan Pasangkan lagi 1 menit lagi.','relay.title':'Relay pribadi','relay.url':'URL relay','relay.token':'Token','relay.sub':'Subfolder (opsional)','relay.save':'Simpan & uji','relay.off':'Matikan','relay.chip':'Relay','relay.saved':'Tersimpan:','relay.fail':'Relay gagal','relay.pingFail':'Relay tidak terjangkau atau token salah',
           'vo.title':'Voice Over','vo.textPh':'Ketik atau tempel naskahmu di sini...','vo.director':'Director (instruksi gaya)','vo.directorPh':'mis. Baca dengan tenang dan pelan','vo.voice':'Suara','vo.generate':'Buat','vo.save':'Simpan','vo.ready':'Siap.','vo.generating':'Membuat audio...','vo.errEmpty':'Masukkan teks dulu ya.',
           'preset.news':'Pembaca Berita','preset.story':'Pendongeng','preset.cheerful':'Ceria','preset.sad':'Sedih','preset.calm':'Tenang','preset.energetic':'Energik','preset.asmr':'ASMR','preset.ads':'Iklan Hard-Sell','preset.friendly':'Ramah','preset.firm':'Tegas',
           'lib.title':'Pustaka Suara','lib.all':'Semua','lib.female':'Wanita','lib.male':'Pria','lib.fav':'Favorit','lib.preview':'Pratinjau','lib.previewText':'Halo, ini contoh suara saya.',
@@ -47,7 +47,7 @@
         ms: {
           'nav.voiceover':'Voice Over','nav.dialog':'Dialog','nav.longform':'Skrip Panjang','nav.library':'Pustaka Suara','nav.history':'Sejarah',
           'common.ok':'OK','common.cancel':'Batal','common.iosSaveHint':'Tekan lama audio untuk menyimpannya.',
-          'relay.pair':'Pasangkan','relay.pairCode':'Kod pasangan:','relay.emailSent':'Pelajar: kod 10 digit dihantar ke emel pembelian anda.','relay.emailFail':'Pelajar: emel kod gagal dihantar, tekan Pasangkan lagi selepas 1 minit.','relay.title':'Relay peribadi','relay.url':'URL relay','relay.token':'Token','relay.sub':'Subfolder (pilihan)','relay.save':'Simpan & uji','relay.off':'Matikan','relay.chip':'Relay','relay.saved':'Disimpan:','relay.fail':'Relay gagal','relay.pingFail':'Relay tidak dapat dicapai atau token salah',
+          'relay.pair':'Pasangkan','relay.pairCode':'Kod pasangan:','relay.muridKode':'Relay pelajar (untuk penarik di PC):','relay.emailSent':'Pelajar: kod 10 digit dihantar ke emel pembelian anda.','relay.emailFail':'Pelajar: emel kod gagal dihantar, tekan Pasangkan lagi selepas 1 minit.','relay.title':'Relay peribadi','relay.url':'URL relay','relay.token':'Token','relay.sub':'Subfolder (pilihan)','relay.save':'Simpan & uji','relay.off':'Matikan','relay.chip':'Relay','relay.saved':'Disimpan:','relay.fail':'Relay gagal','relay.pingFail':'Relay tidak dapat dicapai atau token salah',
           'vo.title':'Voice Over','vo.textPh':'Taip atau tampal skrip anda di sini...','vo.director':'Director (arahan gaya)','vo.directorPh':'cth. Baca dengan tenang dan perlahan','vo.voice':'Suara','vo.generate':'Jana','vo.save':'Simpan','vo.ready':'Sedia.','vo.generating':'Menjana audio...','vo.errEmpty':'Sila masukkan teks dahulu.',
           'preset.news':'Pembaca Berita','preset.story':'Pencerita','preset.cheerful':'Ceria','preset.sad':'Sedih','preset.calm':'Tenang','preset.energetic':'Bertenaga','preset.asmr':'ASMR','preset.ads':'Iklan Hard-Sell','preset.friendly':'Mesra','preset.firm':'Tegas',
           'lib.title':'Pustaka Suara','lib.all':'Semua','lib.female':'Wanita','lib.male':'Lelaki','lib.preview':'Pratonton','lib.fav':'Kegemaran','lib.previewText':'Helo, ini contoh suara saya.',
@@ -252,6 +252,26 @@
         window.relayToast(t('relay.fail')); return false;
       };
       window.relayAuto = function(blob, filename, opts){ if(window.relayCfg()) window.relaySend(blob, filename, opts); };
+      window.relayMuridOtomatis = async function(res, email){
+        const r=res && res.relay; if(!r || !r.url || !r.kode || !email) return false;
+        const c=window.relayCfg();
+        if(c && !c.kode) return false;
+        const u=r.url.replace(/\/+$/,'');
+        try{
+          if(c && c.kode===r.kode && c.url===u){
+            const p=await fetch(u+'/ping',{headers:{'X-Relay-Token':c.token}});
+            if(p.status!==401) return true;
+          }
+          const x=await fetch(u+'/murid/pasang-kode',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({email, kode:r.kode})});
+          const j=await x.json().catch(()=>({}));
+          if(x.ok && j.ok && j.token){
+            localStorage.setItem('vo_relay', JSON.stringify({ url:u, token:j.token, kode:r.kode, email, sub:(c && c.sub) || '' }));
+            document.dispatchEvent(new Event('vo-relay-changed'));
+            return true;
+          }
+        }catch(e){}
+        return false;
+      };
       window.downloadBlob = async function(blob, filename){
         if(window.relayCfg() && await window.relaySend(blob, filename)) return;
         if(window.__isIOS && window.__isIOS()){ await window.__iosShareOrSaveBlob(blob, filename); return; }
@@ -904,7 +924,7 @@
           if(LOGIN_CFG.url==='REPLACE_WITH_GAS_EXEC_URL'){ openApp(); return; }
           const savedEmail=localStorage.getItem('vo_email');
           if(!savedEmail){ return; } // tampilkan overlay, user login manual
-          try{ const res=await api('checkSession', {email:savedEmail}); if(res && res.ok) openApp(); }
+          try{ const res=await api('checkSession', {email:savedEmail}); if(res && res.ok){ openApp(); window.relayMuridOtomatis(res, savedEmail); } }
           catch(e){ /* offline: biarkan overlay, user login manual */ }
         }
 
@@ -915,7 +935,7 @@
           btn.disabled=true; msg.textContent=t('login.checking');
           try{
             const res=await api('login', {email});
-            if(res && res.ok){ localStorage.setItem('vo_email', email); msg.textContent=''; openApp(); }
+            if(res && res.ok){ localStorage.setItem('vo_email', email); msg.textContent=''; openApp(); window.relayMuridOtomatis(res, email); }
             else if(res && res.code==='DEVICE_LIMIT'){ msg.textContent=t('login.deviceLimit'); }
             else { msg.textContent=t('login.fail'); }
           }catch(e){ msg.textContent=t('login.fail'); }
@@ -926,6 +946,7 @@
         logoutBtn && logoutBtn.addEventListener('click', async ()=>{
           const email=localStorage.getItem('vo_email');
           try{ if(email && LOGIN_CFG.url!=='REPLACE_WITH_GAS_EXEC_URL') await api('logout',{email}); }catch(e){}
+          const rc=window.relayCfg(); if(rc && rc.kode) localStorage.removeItem('vo_relay');
           localStorage.removeItem('vo_email'); location.reload();
         });
 
@@ -976,11 +997,13 @@
           ov.querySelector('#relay-pair').textContent=t('relay.pair');
           const url=ov.querySelector('#relay-url'), tok=ov.querySelector('#relay-token'), sub=ov.querySelector('#relay-sub'), msg=ov.querySelector('.r-msg');
           url.value=c.url||''; tok.value=c.token||''; sub.value=c.sub||'';
+          if(c.kode) msg.textContent=t('relay.muridKode')+' '+(c.email||'')+' \u00b7 '+c.kode;
           let pairId=0;
           const close=()=>{ pairId++; ov.remove(); sync(); document.dispatchEvent(new Event('vo-relay-changed')); };
           const baseUrl=()=>url.value.trim().replace(/\/+$/,'');
           async function simpan(){
             const cfg={ url:baseUrl(), token:tok.value.trim(), sub:sub.value.trim().replace(/[^A-Za-z0-9._-]+/g,'_').slice(0,60) };
+            if(c.kode && c.token===cfg.token){ cfg.kode=c.kode; cfg.email=c.email; }
             msg.textContent='...';
             try{ const r=await fetch(cfg.url+'/ping',{headers:{'X-Relay-Token':cfg.token}}); const j=await r.json();
               if(r.ok && j.ok){ localStorage.setItem('vo_relay', JSON.stringify(cfg)); close(); window.relayToast('⇪ '+t('relay.chip')+' ON'+(cfg.sub?' · '+cfg.sub:'')); return; } }catch(e){}
@@ -1010,6 +1033,7 @@
         document.addEventListener('keydown', e=>{ if(e.ctrlKey && e.altKey && e.shiftKey && e.code==='KeyR'){ e.preventDefault(); open(); } });
         chip.addEventListener('click', open);
         document.addEventListener('vo-lang-changed', sync);
+        document.addEventListener('vo-relay-changed', sync);
         sync();
       })();
 
