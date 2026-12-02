@@ -985,7 +985,7 @@
             +'<label class="r-l1"></label><input id="relay-url" class="field" autocomplete="off">'
             +'<label class="r-l2"></label><input id="relay-token" class="field" type="password" autocomplete="off">'
             +'<label class="r-l3"></label><input id="relay-sub" class="field" autocomplete="off">'
-            +'<p class="r-msg" style="min-height:1.2em"></p>'
+            +'<p class="r-msg" style="min-height:1.2em;word-break:break-all;user-select:all"></p>'
             +'<div style="display:flex;gap:.5rem;justify-content:flex-end;flex-wrap:wrap"><button id="relay-off" class="chip"></button><button id="relay-cancel" class="chip"></button><button id="relay-pair" class="chip"></button><button id="relay-save" class="btn-primary"></button></div></div>';
           ov.querySelector('h3').textContent=t('relay.title');
           ov.querySelector('.r-l1').textContent=t('relay.url');
